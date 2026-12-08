@@ -12,7 +12,10 @@ Features
 - Update reading status.
 - Delete books from the collection.
 - Search books by title or author.
-
+- View books that are not started.
+- View completed books.
+- Track currently reading books.
+- Display a reading summary.
 
 Reading Status
 
@@ -32,8 +35,11 @@ Concepts Learned
 - While loops and for loops
 - Conditional statements
 - User input
-  
-  
+- Exception handling ("try-except")
+- List methods ("append()", "remove()")
+- Dictionary keys and values
+- String methods ("lower()", "strip()")
+- Built-in functions ("len()")
 
 Future Improvements
 
@@ -43,6 +49,9 @@ Future Improvements
 - Track reading start and completion dates.
 - Create a graphical user interface.
 
+Author
+
+Siddhi Deshmukh
 Author
 
 **Siddhi Deshmukh**
