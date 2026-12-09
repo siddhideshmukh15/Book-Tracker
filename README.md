@@ -52,6 +52,3 @@ Future Improvements
 Author
 
 Siddhi Deshmukh
-Author
-
-Siddhi Deshmukh
