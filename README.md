@@ -2,20 +2,21 @@
 
 Description
 
-A beginner-friendly Python application that helps users manage their personal book collection and track their reading progress.
+A Python-based application that helps users manage their personal book collection, organize books, and track their reading progress.
 
 Features
 
-- Add new books with title and author details.
+- Add books with title and author details.
 - Generate unique Book IDs.
 - View all books in the collection.
 - Update reading status.
-- Delete books from the collection.
+- Delete books using Book ID.
 - Search books by title or author.
 - View books that are not started.
 - View completed books.
-- Track currently reading books.
-- Display a reading summary.
+- View currently reading books.
+- Display reading summary.
+- Count total books.
 
 Reading Status
 
@@ -51,4 +52,4 @@ Future Improvements
 
 Author
 
-**Siddhi Deshmukh**
+Siddhi Deshmukh
